@@ -1,1 +1,1 @@
-https://github.com/Itseez/opencv/archive/3.4.0.zip
+https://github.com/Itseez/opencv_contrib/archive/3.4.0.zip
