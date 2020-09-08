@@ -1,1 +1,1 @@
-https://github.com/JonathanCMitchell/mobilenet_v2_keras/releases/download/v1.1/mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_96_no_top.h5
+https://github.com/Itseez/opencv/archive/3.4.0.zip
