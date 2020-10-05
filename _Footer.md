@@ -1,1 +1,1 @@
-https://github.com/Itseez/opencv_contrib/archive/3.4.0.zip
+https://github.com/YunYang1994/tensorflow-yolov3/releases/download/v1.0/yolov3_coco.tar.gz
