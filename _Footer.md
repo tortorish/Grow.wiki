@@ -1,1 +1,1 @@
-https://github.com/pjreddie/darknet/blob/master/cfg/yolov3.cfg?raw=true -O ./yolov3.cfg
+https://github.com/Fndroid/clash_for_windows_pkg/releases/tag/0.19.7
